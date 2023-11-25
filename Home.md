@@ -1,2 +1,2 @@
 # TagVideoManager
-TagVideoManagerは
+TagVideoManagerは動画管理アプリケーションです。
