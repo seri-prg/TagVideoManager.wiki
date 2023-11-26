@@ -1,5 +1,5 @@
 # TagVideoManager
-TagVideoManagerは動画管理アプリケーションです。
+TagVideoManagerは動画をタグで管理できるアプリケーションです。
 ### 紹介ページ
 [Readme](https://github.com/seri-prg/TagVideoManager#readme)  
 [紹介動画](https://www.youtube.com/watch?v=DNbisYjaFvs)  
